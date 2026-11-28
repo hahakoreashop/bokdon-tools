@@ -34889,6 +34889,19 @@
    "queuedAt": "2026-08-16"
   },
   {
+   "id": "473000000132",
+   "title": "임신축하금 지원",
+   "category": "임신·출산",
+   "region": "전북",
+   "views": 1531,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005964&bnefType=all&svcId=473000000132",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-11-28"
+  },
+  {
    "id": "405000000671",
    "title": "유축기 대여 서비스(처인구)",
    "category": "임신·출산",
@@ -43013,6 +43026,19 @@
     "수정일"
    ],
    "queuedAt": "2026-08-10"
+  },
+  {
+   "id": "473000000117",
+   "title": "출산장려금 지원",
+   "category": "임신·출산",
+   "region": "전북",
+   "views": 1289,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002612&bnefType=all&svcId=473000000117",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-11-28"
   },
   {
    "id": "631000000137",
@@ -56293,6 +56319,19 @@
     "수정일"
    ],
    "queuedAt": "2026-11-17"
+  },
+  {
+   "id": "473000000372",
+   "title": "출산부 산후조리 비용 지원",
+   "category": "임신·출산",
+   "region": "전북",
+   "views": 1060,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110801&bnefType=all&svcId=473000000372",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-11-28"
   },
   {
    "id": "311000000118",
@@ -69625,6 +69664,19 @@
     "수정일"
    ],
    "queuedAt": "2026-11-17"
+  },
+  {
+   "id": "473000000116",
+   "title": "임산부 및 영유아 등 영양제 지원",
+   "category": "임신·출산",
+   "region": "전북",
+   "views": 905,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002593&bnefType=all&svcId=473000000116",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-11-28"
   },
   {
    "id": "346000000112",
@@ -127337,8 +127389,19 @@
    "type": "new",
    "changed": null,
    "queuedAt": "2026-11-26"
+  },
+  {
+   "id": "183000000024",
+   "title": "제대군인 직업교육훈련",
+   "category": "생활안정",
+   "region": "전국",
+   "views": 0,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2186021&bnefType=all&svcId=183000000024",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-11-28"
   }
  ],
- "updated": "2026-11-26",
- "count": 9767
+ "updated": "2026-11-28",
+ "count": 9772
 }

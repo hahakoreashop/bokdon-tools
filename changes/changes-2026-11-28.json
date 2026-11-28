@@ -1,0 +1,837 @@
+{
+ "date": "2026-11-28",
+ "baseline": false,
+ "total": 10892,
+ "newCount": 8,
+ "modifiedCount": 68,
+ "removedCount": 14,
+ "new": [
+  {
+   "id": "641000000686",
+   "title": "청년 복지포인트",
+   "category": "고용·창업",
+   "region": "경기",
+   "registered": "20250613",
+   "views": 16782,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2144425&bnefType=all&svcId=641000000686"
+  },
+  {
+   "id": "641000000687",
+   "title": "중소기업 청년 노동자 지원사업",
+   "category": "고용·창업",
+   "region": "경기",
+   "registered": "20250613",
+   "views": 5026,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2144426&bnefType=all&svcId=641000000687"
+  },
+  {
+   "id": "490000000274",
+   "title": "화순군 만원임대주택 지원(신혼부부형)",
+   "category": "주거·자립",
+   "region": "전국",
+   "registered": "20240123",
+   "views": 1991,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116112&bnefType=all&svcId=490000000274"
+  },
+  {
+   "id": "383000000145",
+   "title": "노인 개안수술 지원",
+   "category": "보건·의료",
+   "region": "경기",
+   "registered": "20211029",
+   "views": 1961,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803393&bnefType=all&svcId=383000000145"
+  },
+  {
+   "id": "352000000121",
+   "title": "[2026년 마감][연수구] 한의약 난임치료 지원사업",
+   "category": "보건·의료",
+   "region": "인천",
+   "registered": "20240423",
+   "views": 1183,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2119606&bnefType=all&svcId=352000000121"
+  },
+  {
+   "id": "401000000496",
+   "title": "소규모 점포 경영개선 지원",
+   "category": "생활안정",
+   "region": "경기",
+   "registered": "20251211",
+   "views": 973,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169618&bnefType=all&svcId=401000000496"
+  },
+  {
+   "id": "644000000863",
+   "title": "2026년 충청남도 청년 주택임차보증금 이자 지원(신규 최종선정자 보완)",
+   "category": "주거·자립",
+   "region": "충남",
+   "registered": "20261008",
+   "views": 571,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190022&bnefType=all&svcId=644000000863"
+  },
+  {
+   "id": "183000000024",
+   "title": "제대군인 직업교육훈련",
+   "category": "생활안정",
+   "region": "전국",
+   "registered": "20260724",
+   "views": 0,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2186021&bnefType=all&svcId=183000000024"
+  }
+ ],
+ "modified": [
+  {
+   "id": "142100000016",
+   "title": "발달장애인 가족창업 특화사업장 구축지원 사업",
+   "category": "고용·창업",
+   "region": "전국",
+   "views": 2516,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809607&bnefType=all&svcId=142100000016"
+  },
+  {
+   "id": "174100000034",
+   "title": "온라인 신청 시연 테스트(운영)",
+   "category": "생활안정",
+   "region": "전국",
+   "views": 1609,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034"
+  },
+  {
+   "id": "300000000108",
+   "title": "출산장려 건강보험 가입지원",
+   "category": "임신·출산",
+   "region": "서울",
+   "views": 1719,
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004282&bnefType=all&svcId=300000000108"
+  },
+  {
+   "id": "306000000224",
+   "title": "중랑 미취업 청년 자격증 응시료 지원",
+   "category": "고용·창업",
+   "region": "서울",
+   "views": 648,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2152931&bnefType=all&svcId=306000000224"
+  },
+  {
+   "id": "315000000263",
+   "title": "강서 생활민원기동대 서비스",
+   "category": "주거·자립",
+   "region": "서울",
+   "views": 1551,
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2112702&bnefType=all&svcId=315000000263"
+  },
+  {
+   "id": "315000000289",
+   "title": "가정용 음식물처리기(소형감량기) 구매 지원",
+   "category": "문화·환경",
+   "region": "서울",
+   "views": 607,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168592&bnefType=all&svcId=315000000289"
+  },
+  {
+   "id": "355000000117",
+   "title": "임신 초기검사 지원",
+   "category": "임신·출산",
+   "region": "인천",
+   "views": 935,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116620&bnefType=all&svcId=355000000117"
+  },
+  {
+   "id": "355000000123",
+   "title": "[계양구]산모신생아 건강관리서비스 본인부담금 지원",
+   "category": "임신·출산",
+   "region": "인천",
+   "views": 1391,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2132624&bnefType=all&svcId=355000000123"
+  },
+  {
+   "id": "365000000390",
+   "title": "임신부 및 배우자 백일해 접종비 지원",
+   "category": "보건·의료",
+   "region": "대전",
+   "views": 2855,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2151817&bnefType=all&svcId=365000000390"
+  },
+  {
+   "id": "401000000113",
+   "title": "출생축하금 지원",
+   "category": "임신·출산",
+   "region": "경기",
+   "views": 5583,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004491&bnefType=all&svcId=401000000113"
+  },
+  {
+   "id": "401000000489",
+   "title": "시흥시 산후조리비 지원",
+   "category": "임신·출산",
+   "region": "경기",
+   "views": 741,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2162416&bnefType=all&svcId=401000000489"
+  },
+  {
+   "id": "401000000493",
+   "title": "유축기 대여 서비스",
+   "category": "임신·출산",
+   "region": "경기",
+   "views": 471,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164816&bnefType=all&svcId=401000000493"
+  },
+  {
+   "id": "409000000160",
+   "title": "김포시 백일해 예방접종 지원",
+   "category": "보건·의료",
+   "region": "경기",
+   "views": 208,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2186616&bnefType=all&svcId=409000000160"
+  },
+  {
+   "id": "450000000169",
+   "title": "소상공인 카드가맹점 카드수수료 지원",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 10,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191225&bnefType=all&svcId=450000000169"
+  },
+  {
+   "id": "454000000103",
+   "title": "친환경 인증 쌀 포장재 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 844,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000165&bnefType=all&svcId=454000000103"
+  },
+  {
+   "id": "454000000104",
+   "title": "소규모 도정공장 쌀 포장재 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 620,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000183&bnefType=all&svcId=454000000104"
+  },
+  {
+   "id": "454000000106",
+   "title": "젖소 사육농가 환경개선 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 889,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000221&bnefType=all&svcId=454000000106"
+  },
+  {
+   "id": "454000000110",
+   "title": "젖소농가 급이기 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 897,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000650&bnefType=all&svcId=454000000110"
+  },
+  {
+   "id": "454000000111",
+   "title": "한우 개량 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 892,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000691&bnefType=all&svcId=454000000111"
+  },
+  {
+   "id": "454000000112",
+   "title": "젖소 우량정액 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 898,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000785&bnefType=all&svcId=454000000112"
+  },
+  {
+   "id": "454000000113",
+   "title": "양돈농가 임신진단기 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 958,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000786&bnefType=all&svcId=454000000113"
+  },
+  {
+   "id": "454000000115",
+   "title": "GAP 안정성 분석비 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 1374,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002255&bnefType=all&svcId=454000000115"
+  },
+  {
+   "id": "454000000118",
+   "title": "육우사육농가 육성 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 1060,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002258&bnefType=all&svcId=454000000118"
+  },
+  {
+   "id": "454000000119",
+   "title": "축산농가 도우미 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 875,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002259&bnefType=all&svcId=454000000119"
+  },
+  {
+   "id": "454000000122",
+   "title": "축산 환경개선제 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 1015,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002680&bnefType=all&svcId=454000000122"
+  },
+  {
+   "id": "454000000123",
+   "title": "호국보훈가족 등 위문",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 1203,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003167&bnefType=all&svcId=454000000123"
+  },
+  {
+   "id": "454000000124",
+   "title": "참전유공자 배우자 복지수당",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 1328,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003199&bnefType=all&svcId=454000000124"
+  },
+  {
+   "id": "454000000125",
+   "title": "보훈명예수당",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 1083,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003225&bnefType=all&svcId=454000000125"
+  },
+  {
+   "id": "454000000126",
+   "title": "소규모 도정공장 기계장비 지원",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 648,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003375&bnefType=all&svcId=454000000126"
+  },
+  {
+   "id": "454000000129",
+   "title": "한우 농가 사료배합기 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 885,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003539&bnefType=all&svcId=454000000129"
+  },
+  {
+   "id": "454000000130",
+   "title": "독립유공자(유족) 의료비 지원",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 984,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003595&bnefType=all&svcId=454000000130"
+  },
+  {
+   "id": "454000000131",
+   "title": "참전유공자 사망위로금 지급",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 1199,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003596&bnefType=all&svcId=454000000131"
+  },
+  {
+   "id": "454000000135",
+   "title": "벼 못자리용 제조상토 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 872,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003875&bnefType=all&svcId=454000000135"
+  },
+  {
+   "id": "454000000136",
+   "title": "종계농가 자동급이급수기 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 892,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003890&bnefType=all&svcId=454000000136"
+  },
+  {
+   "id": "454000000138",
+   "title": "고능력 젖소개량 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 1003,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003959&bnefType=all&svcId=454000000138"
+  },
+  {
+   "id": "454000000139",
+   "title": "동물사체 처리시설 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 775,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004095&bnefType=all&svcId=454000000139"
+  },
+  {
+   "id": "454000000140",
+   "title": "다문화가족 모국방문 지원",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 1128,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004128&bnefType=all&svcId=454000000140"
+  },
+  {
+   "id": "454000000142",
+   "title": "착유장비 현대화 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 1006,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004225&bnefType=all&svcId=454000000142"
+  },
+  {
+   "id": "454000000143",
+   "title": "벼 육묘상자 처리제 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 551,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004249&bnefType=all&svcId=454000000143"
+  },
+  {
+   "id": "454000000144",
+   "title": "참전유공자 지원수당",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 1095,
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004310&bnefType=all&svcId=454000000144"
+  },
+  {
+   "id": "454000000147",
+   "title": "젖소농가 냉방기 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 944,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004630&bnefType=all&svcId=454000000147"
+  },
+  {
+   "id": "454000000148",
+   "title": "양돈농가 자동급이기 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 941,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004633&bnefType=all&svcId=454000000148"
+  },
+  {
+   "id": "454000000152",
+   "title": "독립유공자 지원수당",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 1068,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004735&bnefType=all&svcId=454000000152"
+  },
+  {
+   "id": "454000000154",
+   "title": "농약살포작업 보호장비 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 919,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004917&bnefType=all&svcId=454000000154"
+  },
+  {
+   "id": "454000000157",
+   "title": "양돈농가 기자재 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 1130,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005160&bnefType=all&svcId=454000000157"
+  },
+  {
+   "id": "454000000158",
+   "title": "저소득 주민 국민건강보험료 지원",
+   "category": "보건·의료",
+   "region": "충남",
+   "views": 703,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005464&bnefType=all&svcId=454000000158"
+  },
+  {
+   "id": "454000000159",
+   "title": "양돈농가 단열처리시설 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 1133,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005606&bnefType=all&svcId=454000000159"
+  },
+  {
+   "id": "454000000164",
+   "title": "축산분뇨 악취저감용 미생물 배양종균 지원",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 968,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006003&bnefType=all&svcId=454000000164"
+  },
+  {
+   "id": "454000000165",
+   "title": "양계농가 단열처리시설 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 1158,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006296&bnefType=all&svcId=454000000165"
+  },
+  {
+   "id": "454000000169",
+   "title": "가축분뇨처리장비 지원",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 1043,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006647&bnefType=all&svcId=454000000169"
+  },
+  {
+   "id": "454000000170",
+   "title": "곤포사일리지용 비닐 지원",
+   "category": "농림축산어업",
+   "region": "충남",
+   "views": 1006,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006683&bnefType=all&svcId=454000000170"
+  },
+  {
+   "id": "454000000181",
+   "title": "보호종료아동 자립지원 사업(자체)",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 959,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110209&bnefType=all&svcId=454000000181"
+  },
+  {
+   "id": "454000000182",
+   "title": "가정위탁 보호비 추가 지원",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 568,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110210&bnefType=all&svcId=454000000182"
+  },
+  {
+   "id": "454000000183",
+   "title": "아이돌봄지원사업(논산형)",
+   "category": "보호·돌봄",
+   "region": "충남",
+   "views": 1053,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110123&bnefType=all&svcId=454000000183"
+  },
+  {
+   "id": "454000000250",
+   "title": "논산시민안전보험",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 855,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128813&bnefType=all&svcId=454000000250"
+  },
+  {
+   "id": "473000000116",
+   "title": "임산부 및 영유아 등 영양제 지원",
+   "category": "임신·출산",
+   "region": "전북",
+   "views": 905,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002593&bnefType=all&svcId=473000000116"
+  },
+  {
+   "id": "473000000117",
+   "title": "출산장려금 지원",
+   "category": "임신·출산",
+   "region": "전북",
+   "views": 1289,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002612&bnefType=all&svcId=473000000117"
+  },
+  {
+   "id": "473000000132",
+   "title": "임신축하금 지원",
+   "category": "임신·출산",
+   "region": "전북",
+   "views": 1531,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005964&bnefType=all&svcId=473000000132"
+  },
+  {
+   "id": "473000000372",
+   "title": "출산부 산후조리 비용 지원",
+   "category": "임신·출산",
+   "region": "전북",
+   "views": 1060,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110801&bnefType=all&svcId=473000000372"
+  },
+  {
+   "id": "485000000120",
+   "title": "가정폭력피해자 의료비 지원",
+   "category": "생활안정",
+   "region": "전국",
+   "views": 1140,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003432&bnefType=all&svcId=485000000120"
+  },
+  {
+   "id": "560000000144",
+   "title": "포천시 청년·신혼부부 공공임대주택 주거비 지원(월 임대료)(신규신청)",
+   "category": "주거·자립",
+   "region": "경기",
+   "views": 223,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2179119&bnefType=all&svcId=560000000144"
+  },
+  {
+   "id": "626000000617",
+   "title": "부산시 전세피해임차인 주거안정지원금 지원",
+   "category": "주거·자립",
+   "region": "부산",
+   "views": 6739,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617"
+  },
+  {
+   "id": "628000000781",
+   "title": "2026년 천사지원금 지급",
+   "category": "임신·출산",
+   "region": "인천",
+   "views": 1889,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2171418&bnefType=all&svcId=628000000781"
+  },
+  {
+   "id": "B46001400003",
+   "title": "기부식품등 제공사업(푸드뱅크·푸드마켓)",
+   "category": "보호·돌봄",
+   "region": "전국",
+   "views": 57572,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002071&bnefType=all&svcId=B46001400003"
+  },
+  {
+   "id": "O00003000001",
+   "title": "G-하우징",
+   "category": "주거·자립",
+   "region": "전국",
+   "views": 9141,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001673&bnefType=all&svcId=O00003000001"
+  },
+  {
+   "id": "O00022200004",
+   "title": "강동구 공영주차장 차량 즉시감면",
+   "category": "생활안정",
+   "region": "서울",
+   "views": 729,
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127908&bnefType=all&svcId=O00022200004"
+  },
+  {
+   "id": "O00023200002",
+   "title": "공영 및 거주자주차장 이용요금 감면",
+   "category": "생활안정",
+   "region": "전국",
+   "views": 1114,
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000494&bnefType=all&svcId=O00023200002"
+  },
+  {
+   "id": "O00027400004",
+   "title": "진도 청년드림 만원주택 공급(공공임대주택)",
+   "category": "주거·자립",
+   "region": "전국",
+   "views": 87,
+   "changed": [
+    "수정일"
+   ],
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2189720&bnefType=all&svcId=O00027400004"
+  }
+ ]
+}
