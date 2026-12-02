@@ -1678,6 +1678,19 @@
    "queuedAt": "2026-08-10"
   },
   {
+   "id": "336000000280",
+   "title": "부산 강서구 입학 및 학습지원비 지원",
+   "category": "보육·교육",
+   "region": "부산",
+   "views": 34894,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124002&bnefType=all&svcId=336000000280",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-02"
+  },
+  {
    "id": "B01000300013",
    "title": "소상공인·자영업자 새출발기금 채무조정 프로그램",
    "category": "생활안정",
@@ -126454,6 +126467,17 @@
    "queuedAt": "2026-11-17"
   },
   {
+   "id": "560000000145",
+   "title": "포천시 청년·신혼부부 공공임대주택 주거비 지원(월 임대료)(기 선정자 신청)",
+   "category": "주거·자립",
+   "region": "경기",
+   "views": 4,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191620&bnefType=all&svcId=560000000145",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-02"
+  },
+  {
    "id": "445000000255",
    "title": "진천군 어린이집 입학준비금 지원",
    "category": "보육·교육",
@@ -126916,6 +126940,28 @@
    "type": "new",
    "changed": null,
    "queuedAt": "2026-11-26"
+  },
+  {
+   "id": "536000000617",
+   "title": "4~6세 아동 대상 수두 추가 예방접종 무료 지원",
+   "category": "보건·의료",
+   "region": "경남",
+   "views": 1,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190920&bnefType=all&svcId=536000000617",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-02"
+  },
+  {
+   "id": "536000000618",
+   "title": "밀양시 55세 이상 저소득층 대상포진 예방접종비용 일부 지원",
+   "category": "보건·의료",
+   "region": "경남",
+   "views": 1,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190921&bnefType=all&svcId=536000000618",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-02"
   },
   {
    "id": "370000000132",
@@ -127400,8 +127446,19 @@
    "type": "new",
    "changed": null,
    "queuedAt": "2026-11-28"
+  },
+  {
+   "id": "308000000268",
+   "title": "임산부 및 배우자, 산후조리원종사자 백일해 예방접종 지원",
+   "category": "보건·의료",
+   "region": "서울",
+   "views": 0,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191321&bnefType=all&svcId=308000000268",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-02"
   }
  ],
- "updated": "2026-11-28",
- "count": 9772
+ "updated": "2026-12-02",
+ "count": 9777
 }
