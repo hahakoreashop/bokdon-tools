@@ -125528,6 +125528,17 @@
    "queuedAt": "2026-10-28"
   },
   {
+   "id": "554000000209",
+   "title": "광주시 산후조리비 지원",
+   "category": "보건·의료",
+   "region": "경기",
+   "views": 12,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191426&bnefType=all&svcId=554000000209",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-05"
+  },
+  {
    "id": "445000000256",
    "title": "진천군 어린이집 졸업앨범비 지원",
    "category": "보육·교육",
@@ -125651,6 +125662,17 @@
    "queuedAt": "2026-10-28"
   },
   {
+   "id": "554000000208",
+   "title": "광주시 임신축하금 지원",
+   "category": "임신·출산",
+   "region": "경기",
+   "views": 10,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191425&bnefType=all&svcId=554000000208",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-05"
+  },
+  {
    "id": "135200005029",
    "title": "자활근로 참여확인서 발급",
    "category": "고용·창업",
@@ -125704,6 +125726,28 @@
    "type": "new",
    "changed": null,
    "queuedAt": "2026-11-20"
+  },
+  {
+   "id": "558000000309",
+   "title": "계룡시 다자녀가정 입학지원금",
+   "category": "보육·교육",
+   "region": "충남",
+   "views": 9,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191421&bnefType=all&svcId=558000000309",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-05"
+  },
+  {
+   "id": "558000000310",
+   "title": "계룡시 제대군인 정착지원금 지원",
+   "category": "보육·교육",
+   "region": "충남",
+   "views": 9,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191422&bnefType=all&svcId=558000000310",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-05"
   },
   {
    "id": "537000001450",
@@ -125981,6 +126025,17 @@
    "type": "new",
    "changed": null,
    "queuedAt": "2026-11-26"
+  },
+  {
+   "id": "558000000308",
+   "title": "계룡시 미혼남녀 결혼지원금 지원",
+   "category": "생활안정",
+   "region": "충남",
+   "views": 7,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191420&bnefType=all&svcId=558000000308",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-05"
   },
   {
    "id": "406000000526",
@@ -127459,6 +127514,6 @@
    "queuedAt": "2026-12-02"
   }
  ],
- "updated": "2026-12-02",
- "count": 9777
+ "updated": "2026-12-05",
+ "count": 9782
 }
