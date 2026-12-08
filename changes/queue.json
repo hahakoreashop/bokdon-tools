@@ -15965,6 +15965,20 @@
    "queuedAt": "2026-08-01"
   },
   {
+   "id": "420000000174",
+   "title": "(재)강릉시미래인재육성재단 자립장학금",
+   "category": "보육·교육",
+   "region": "강원",
+   "views": 2858,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006038&bnefType=all&svcId=420000000174",
+   "type": "modified",
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "queuedAt": "2026-12-08"
+  },
+  {
    "id": "648000001064",
    "title": "노인 시력 찾아드리기",
    "category": "보건·의료",
@@ -30997,6 +31011,19 @@
     "수정일"
    ],
    "queuedAt": "2026-11-17"
+  },
+  {
+   "id": "647000000143",
+   "title": "무의탁노인 건강음료배달 및 안부묻기",
+   "category": "보호·돌봄",
+   "region": "경북",
+   "views": 1669,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004569&bnefType=all&svcId=647000000143",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-08"
   },
   {
    "id": "322000000112",
@@ -48209,6 +48236,20 @@
    "queuedAt": "2026-11-17"
   },
   {
+   "id": "420000000159",
+   "title": "(재)강릉시미래인재육성재단 진학장학금",
+   "category": "보육·교육",
+   "region": "강원",
+   "views": 1191,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002166&bnefType=all&svcId=420000000159",
+   "type": "modified",
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "queuedAt": "2026-12-08"
+  },
+  {
    "id": "321000000120",
    "title": "서초구 정신건강 의료비 지원",
    "category": "보건·의료",
@@ -48981,6 +49022,19 @@
     "수정일"
    ],
    "queuedAt": "2026-11-17"
+  },
+  {
+   "id": "647000000160",
+   "title": "경로식당 무료급식 지원",
+   "category": "보호·돌봄",
+   "region": "경북",
+   "views": 1177,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006310&bnefType=all&svcId=647000000160",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-08"
   },
   {
    "id": "B55263500012",
@@ -50176,6 +50230,20 @@
     "수정일"
    ],
    "queuedAt": "2026-11-20"
+  },
+  {
+   "id": "420000000157",
+   "title": "(재)강릉시미래인재육성재단 우수장학금",
+   "category": "보육·교육",
+   "region": "강원",
+   "views": 1155,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001918&bnefType=all&svcId=420000000157",
+   "type": "modified",
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "queuedAt": "2026-12-08"
   },
   {
    "id": "490000000117",
@@ -52998,6 +53066,20 @@
     "수정일"
    ],
    "queuedAt": "2026-08-16"
+  },
+  {
+   "id": "420000000168",
+   "title": "(재)강릉시미래인재육성재단 특기장학금",
+   "category": "보육·교육",
+   "region": "강원",
+   "views": 1109,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004352&bnefType=all&svcId=420000000168",
+   "type": "modified",
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "queuedAt": "2026-12-08"
   },
   {
    "id": "315000000109",
@@ -69248,6 +69330,20 @@
     "수정일"
    ],
    "queuedAt": "2026-08-16"
+  },
+  {
+   "id": "481000000122",
+   "title": "국가보훈대상자 수당 및 사망위로금 지원",
+   "category": "생활안정",
+   "region": "전국",
+   "views": 909,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005910&bnefType=all&svcId=481000000122",
+   "type": "modified",
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "queuedAt": "2026-12-08"
   },
   {
    "id": "548000000105",
@@ -127514,6 +127610,6 @@
    "queuedAt": "2026-12-02"
   }
  ],
- "updated": "2026-12-05",
- "count": 9782
+ "updated": "2026-12-08",
+ "count": 9789
 }
