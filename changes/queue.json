@@ -35401,6 +35401,19 @@
    "queuedAt": "2026-09-13"
   },
   {
+   "id": "O00026100001",
+   "title": "도시철도 요금 면제(장애인)",
+   "category": "생활안정",
+   "region": "전국",
+   "views": 1513,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000023&bnefType=all&svcId=O00026100001",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-11"
+  },
+  {
    "id": "300000000127",
    "title": "암표지자 검사 서비스",
    "category": "보건·의료",
@@ -47120,6 +47133,19 @@
     "수정일"
    ],
    "queuedAt": "2026-11-17"
+  },
+  {
+   "id": "420000000171",
+   "title": "가정위탁아동 양육보조금 지원",
+   "category": "보육·교육",
+   "region": "강원",
+   "views": 1209,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005518&bnefType=all&svcId=420000000171",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-11"
   },
   {
    "id": "311000000115",
@@ -81965,6 +81991,19 @@
     "수정일"
    ],
    "queuedAt": "2026-09-13"
+  },
+  {
+   "id": "O00026100012",
+   "title": "도시철도 요금 면제(보훈보상대상자)",
+   "category": "생활안정",
+   "region": "전국",
+   "views": 787,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109914&bnefType=all&svcId=O00026100012",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-11"
   },
   {
    "id": "646000000158",
@@ -125448,6 +125487,17 @@
    "queuedAt": "2026-08-04"
   },
   {
+   "id": "628000000782",
+   "title": "[인천](보건복지부)영유아 발달 정밀검사비 지원",
+   "category": "임신·출산",
+   "region": "인천",
+   "views": 19,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192121&bnefType=all&svcId=628000000782",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-11"
+  },
+  {
    "id": "522000000296",
    "title": "칠곡군 가족 백일해 예방접종 지원사업",
    "category": "보건·의료",
@@ -127610,6 +127660,6 @@
    "queuedAt": "2026-12-02"
   }
  ],
- "updated": "2026-12-08",
- "count": 9789
+ "updated": "2026-12-11",
+ "count": 9793
 }
