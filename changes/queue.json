@@ -34443,6 +34443,19 @@
    "queuedAt": "2026-08-16"
   },
   {
+   "id": "409000000101",
+   "title": "북한이탈주민 교육수강료 지원",
+   "category": "보육·교육",
+   "region": "경기",
+   "views": 1552,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000023&bnefType=all&svcId=409000000101",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-14"
+  },
+  {
    "id": "O00086000001",
    "title": "마포인재육성장학생 장학금 지원",
    "category": "보육·교육",
@@ -39246,6 +39259,17 @@
     "수정일"
    ],
    "queuedAt": "2026-08-16"
+  },
+  {
+   "id": "312000000115",
+   "title": "장·노 돌봄서비스",
+   "category": "생활안정",
+   "region": "서울",
+   "views": 1393,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004124&bnefType=all&svcId=312000000115",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-14"
   },
   {
    "id": "331000000121",
@@ -44729,6 +44753,17 @@
     "수정일"
    ],
    "queuedAt": "2026-08-25"
+  },
+  {
+   "id": "312000000121",
+   "title": "정신적장애인 시민옹호인 양성 지원",
+   "category": "생활안정",
+   "region": "서울",
+   "views": 1255,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005783&bnefType=all&svcId=312000000121",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-14"
   },
   {
    "id": "487000000109",
@@ -53927,6 +53962,19 @@
     "수정일"
    ],
    "queuedAt": "2026-11-17"
+  },
+  {
+   "id": "409000000108",
+   "title": "북한이탈주민 건강검진 지원",
+   "category": "보건·의료",
+   "region": "경기",
+   "views": 1097,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806293&bnefType=all&svcId=409000000108",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-14"
   },
   {
    "id": "O00023800006",
@@ -126184,6 +126232,28 @@
    "queuedAt": "2026-12-05"
   },
   {
+   "id": "626000000681",
+   "title": "부산시 소상공인 에너지바우처 지급",
+   "category": "고용·창업",
+   "region": "부산",
+   "views": 7,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191821&bnefType=all&svcId=626000000681",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-14"
+  },
+  {
+   "id": "626000000682",
+   "title": "부산 승용차요일제 가입 자동차세 10% 감면",
+   "category": "문화·환경",
+   "region": "부산",
+   "views": 7,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192420&bnefType=all&svcId=626000000682",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-14"
+  },
+  {
    "id": "406000000526",
    "title": "파주시 수도요금 감면",
    "category": "생활안정",
@@ -126292,6 +126362,28 @@
    "type": "new",
    "changed": null,
    "queuedAt": "2026-11-17"
+  },
+  {
+   "id": "626000000683",
+   "title": "부산 승용차요일제 가입 공영주차장 요금 50% 할인",
+   "category": "문화·환경",
+   "region": "부산",
+   "views": 6,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192421&bnefType=all&svcId=626000000683",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-14"
+  },
+  {
+   "id": "626000000684",
+   "title": "부산 승용차요일제 가입 주거지주차요금 20% 감면",
+   "category": "문화·환경",
+   "region": "부산",
+   "views": 6,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192422&bnefType=all&svcId=626000000684",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-14"
   },
   {
    "id": "321000000143",
@@ -127658,8 +127750,19 @@
    "type": "new",
    "changed": null,
    "queuedAt": "2026-12-02"
+  },
+  {
+   "id": "641000000882",
+   "title": "장애인 자립주택 운영 지원",
+   "category": "생활안정",
+   "region": "경기",
+   "views": 0,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2189145&bnefType=all&svcId=641000000882",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-14"
   }
  ],
- "updated": "2026-12-11",
- "count": 9793
+ "updated": "2026-12-14",
+ "count": 9802
 }
