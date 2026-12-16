@@ -9212,6 +9212,19 @@
    "queuedAt": "2026-08-16"
   },
   {
+   "id": "WII000000570",
+   "title": "척수장애인 재활훈련 지원",
+   "category": "보건·의료",
+   "region": "전국",
+   "views": 4780,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=16195&bnefType=all&svcId=WII000000570",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-16"
+  },
+  {
    "id": "629000000180",
    "title": "복지사각지대노랑호루라기지원",
    "category": "생활안정",
@@ -18753,6 +18766,20 @@
    "queuedAt": "2026-08-07"
   },
   {
+   "id": "WII000000520",
+   "title": "중도시각장애인 재활훈련 지원",
+   "category": "보건·의료",
+   "region": "전국",
+   "views": 2492,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=16192&bnefType=all&svcId=WII000000520",
+   "type": "modified",
+   "changed": [
+    "내용",
+    "수정일"
+   ],
+   "queuedAt": "2026-12-16"
+  },
+  {
    "id": "311000000137",
    "title": "임산부 및 영유아가정 아이맘택시",
    "category": "임신·출산",
@@ -19341,6 +19368,19 @@
     "수정일"
    ],
    "queuedAt": "2026-08-07"
+  },
+  {
+   "id": "WII000000540",
+   "title": "장애인 자립생활 지원센터 운영 지원",
+   "category": "주거·자립",
+   "region": "전국",
+   "views": 2424,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=16191&bnefType=all&svcId=WII000000540",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-16"
   },
   {
    "id": "513000000113",
@@ -22172,6 +22212,19 @@
    "queuedAt": "2026-08-19"
   },
   {
+   "id": "WII000000390",
+   "title": "시각장애인 음악 재활센터 운영 지원",
+   "category": "보건·의료",
+   "region": "전국",
+   "views": 2165,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=60143&bnefType=all&svcId=WII000000390",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-16"
+  },
+  {
    "id": "321000000102",
    "title": "서초 아이돌보미·손주돌보미·119아이돌보미 지원",
    "category": "보육·교육",
@@ -23086,6 +23139,19 @@
    "queuedAt": "2026-08-04"
   },
   {
+   "id": "WII000000470",
+   "title": "장애인보조견 전문훈련기관 지원",
+   "category": "보호·돌봄",
+   "region": "전국",
+   "views": 2105,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=16194&bnefType=all&svcId=WII000000470",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-16"
+  },
+  {
    "id": "646000000115",
    "title": "공공산후조리원 감면료 지원",
    "category": "임신·출산",
@@ -23386,6 +23452,19 @@
     "수정일"
    ],
    "queuedAt": "2026-08-16"
+  },
+  {
+   "id": "SD0000001087",
+   "title": "수어통역센터 운영 지원",
+   "category": "행정·안전",
+   "region": "전국",
+   "views": 2082,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=592646&bnefType=all&svcId=SD0000001087",
+   "type": "modified",
+   "changed": [
+    "수정일"
+   ],
+   "queuedAt": "2026-12-16"
   },
   {
    "id": "345000000103",
@@ -127763,6 +127842,6 @@
    "queuedAt": "2026-12-14"
   }
  ],
- "updated": "2026-12-14",
- "count": 9802
+ "updated": "2026-12-16",
+ "count": 9808
 }
