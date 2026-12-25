@@ -140875,6 +140875,17 @@
    "queuedAt": "2026-12-14"
   },
   {
+   "id": "929000000219",
+   "title": "제주특별자치도교육청 초·중·고 입학준비금 지원",
+   "category": "보육·교육",
+   "region": "제주",
+   "views": 6,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190621&bnefType=all&svcId=929000000219",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-25"
+  },
+  {
    "id": "321000000143",
    "title": "서초구 무료법률상담 지원",
    "category": "행정·안전",
@@ -142263,6 +142274,6 @@
    "queuedAt": "2026-12-22"
   }
  ],
- "updated": "2026-12-22",
- "count": 11119
+ "updated": "2026-12-25",
+ "count": 11120
 }
