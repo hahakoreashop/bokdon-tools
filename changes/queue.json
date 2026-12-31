@@ -117848,6 +117848,17 @@
    "queuedAt": "2026-08-16"
   },
   {
+   "id": "430000000156",
+   "title": "인삼농가 해가림시설 지원",
+   "category": "농림축산어업",
+   "region": "강원",
+   "views": 571,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006551&bnefType=all&svcId=430000000156",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-31"
+  },
+  {
    "id": "308000000266",
    "title": "2026년 강북구 구민안전보험 안내",
    "category": "행정·안전",
@@ -142272,8 +142283,41 @@
    "type": "new",
    "changed": null,
    "queuedAt": "2026-12-22"
+  },
+  {
+   "id": "344000000121",
+   "title": "신혼부부 주택자금 대출이자 지원사업",
+   "category": "주거·자립",
+   "region": "대구",
+   "views": 0,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2193524&bnefType=all&svcId=344000000121",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-31"
+  },
+  {
+   "id": "406000000543",
+   "title": "파주놀이구름 다회권 반환금 지급",
+   "category": "보육·교육",
+   "region": "경기",
+   "views": 0,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192520&bnefType=all&svcId=406000000543",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-31"
+  },
+  {
+   "id": "406000000544",
+   "title": "파주시 백일해 예방접종 지원",
+   "category": "보건·의료",
+   "region": "경기",
+   "views": 0,
+   "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192523&bnefType=all&svcId=406000000544",
+   "type": "new",
+   "changed": null,
+   "queuedAt": "2026-12-31"
   }
  ],
- "updated": "2026-12-29",
- "count": 11120
+ "updated": "2026-12-31",
+ "count": 11124
 }
